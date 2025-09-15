@@ -1,2 +1,2 @@
-# heart-disease-prediction
+# ai-health-assistant
 Predict whether a patient has a medical condition based on their health attributes.
